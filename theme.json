@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "dawnvision-editorial",
+  "name": "DawnVision Editorial",
+  "version": "0.1.0-preview.1",
+  "description": "An experimental preview of a reference-derived editorial theme built from saturated blue fields, paper-white reading surfaces, serif-led hierarchy, square geometry, and restrained utility controls.",
+  "authority": "optional-reference-derived",
+  "license": "MIT",
+  "repository": "https://github.com/qlhouseClub/dawnvision-editorial",
+  "entrypoints": {
+    "css": "src/theme.css",
+    "tokensCss": "src/tokens.css",
+    "tokensJson": "src/tokens.json",
+    "designGuide": "docs/THEME.md",
+    "designGuideZhCn": "docs/THEME.zh-CN.md",
+    "preview": "preview/index.html"
+  },
+  "activation": {
+    "mode": "explicit-user-selection-or-recorded-fit",
+    "mustNotOverrideBindingSystem": true,
+    "requiresSignatureAndOrdinaryStateProof": true
+  },
+  "compatibility": {
+    "css": "Modern evergreen browsers",
+    "agent": "Any agent able to read Markdown, JSON, and CSS",
+    "fonts": "External web fonts are optional; fallback stacks are included"
+  }
+}

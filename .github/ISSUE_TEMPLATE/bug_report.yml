@@ -1,0 +1,42 @@
+name: Theme defect
+description: Report a reproducible visual, responsive, accessibility, token, or documentation defect.
+title: "[Defect] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Provide reproducible evidence and remove private or licensed material before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: Theme version
+      placeholder: 0.1.0-preview.1
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Explain what fails and how it affects understanding, operation, consistency, or accessibility.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Include viewport, browser, content, state, and steps.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Add measured geometry, screenshots, console output, or token mappings without private data.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Submission safety
+      options:
+        - label: I removed secrets, private paths, customer data, and unlicensed assets.
+          required: true
